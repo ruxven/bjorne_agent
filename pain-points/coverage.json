@@ -2665,7 +2665,7 @@
         "line_count": 10,
         "line_hit": 10,
         "branch_count": 10,
-        "branch_hit": 8,
+        "branch_hit": 9,
         "function_name": "Json.cpp:_ZN12bjorne_agent4json12_GLOBAL__N_16Parser14skipWhitespaceEv"
       }
     ]
